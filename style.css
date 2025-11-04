@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image: url("images/main.jpg");
+    justify-content: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+    margin: 0;
+
+
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(8, 2, 2, 0.155);
+    border: 2px solid rgba(0, 0, 0, 0);
+    height: 4rem;
+    width: 100%;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    position: fixed;
+    z-index: 1000;
+}
+
+nav h1 {
+    padding-left: 4rem;
+    color: white;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-right: 2rem;
+
+}
+
+ul li {
+    list-style: none;
+    margin-left: 2rem;
+
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: large;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: aqua;
+}
+
+.container {
+    min-height: 100vh;
+    background-color: rgba(255, 255, 0, 0);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+.Box {
+    border: 2px solid rgba(255, 255, 255, 0.201);
+    border-radius: 10px;
+    background-color: rgba(32, 190, 190, 0);
+    color: white;
+    width: 600px;
+    padding: 40px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+
+
+
+.Box h1 {
+    font-size: 40px;
+    padding: 10px;
+}
+
+.Box p {
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+}
+
+.Box:hover {
+    border: 2px solid aqua;
+}
+.aboutbox{
+    margin-top: 65px;
+}
+.aboutbox img {
+    width: 150px;
+    height: 200px;
+    border: 2px solid burlywood;
+    border-radius: 10px;
+    padding-top: 0px;
+
+}
+
+.aboutbox img:hover {
+    border: 2px solid aqua;
+}
+
+.aboutbox p {
+    padding: 10px;
+}
+
+.icon img {
+    width: 20px;
+    height: 20px;
+    text-align: center;
+
+
+    border: none;
+}
+
+.c1 {
+    margin-top: 30px;
+    height: 100vh;
+}
+
+.sercon {
+    display: flex;
+    text-align: center;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+
+}
+
+.sc {
+    border: 2px solid rgb(11, 11, 10);
+    background-color: rgba(172, 255, 47, 0);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 28vw;
+    min-height: 50vh;
+    margin-top: 30vh;
+    margin-bottom: 20vh;
+   
+}
+
+i.fa-html5 {
+    color: orangered;
+    font-size: 40px;
+}
+
+i.fa-css3 {
+    color: rgb(8, 171, 236);
+    font-size: 40px;
+}
+
+i.fa-js {
+    color: yellow;
+    font-size: 40px;
+}
+
+footer {
+    width: 100%;
+    height: 4rem;
+    background-color: rgba(255, 255, 255, 0.603);
+    color: black;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem 0;
+    font-size: 1.2rem;
+    backdrop-filter: blur(10px);
+}
+
+.c2 {
+    display: flex;
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+   
+}
+
+.cbox {
+background-color: rgba(5, 2, 2, 0.363);
+
+    min-height: 60vh;
+}
+
+.cbox ul {
+    display: flex;
+    justify-content: start;
+    flex-wrap: wrap;
+    padding: 20px;
+    margin: 0;
+    list-style: none;
+
+}
+
+.cbox ul li {
+
+    text-align: left;
+    padding: 10px;
+
+    font-size: 1.5rem;
+
+}
